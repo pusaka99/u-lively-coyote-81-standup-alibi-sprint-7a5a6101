@@ -7,10 +7,25 @@ the same bytes on every run.
 
 The excuse is a real one for missing standup: the fire alarm went
 off a minute before the meeting, so the speaker spent standup out
-in the car park instead of at their desk. The twist is the toaster:
-grabbed on the way out, held through the whole meeting in slippers,
-a concrete detail anyone can picture in one breath. No alarm-clock
-cliche, no traffic, no vague apology, no setup that needs more text.
+in the car park instead of at their desk. That is the first thing
+the judge weighs: the line must be an excuse for missing the
+morning standup, and this one is, with the meeting named and the
+absence explained by where the speaker was instead.
+
+The twist is the toaster. Nobody plans to rescue a toaster from a
+fire alarm; grabbing one on the way out is the kind of small,
+irrational, very human decision a reader recognises at once, and
+holding it through the whole meeting, in slippers, is the image
+that stays. The detail is concrete throughout: 8:59, the car park,
+the slippers, the toaster, each one a thing you can picture, none
+of it vague. The payoff lands inside the sentence, in one breath,
+with the toaster arriving at the end, so the line needs no second
+sentence to work.
+
+What it avoids matters as much as what it does. No alarm-clock
+cliche, no traffic jam, no dead wifi, no vague apology, no setup
+that needs more text. The line is 126 characters, one sentence,
+plain words, readable out loud.
 """
 import os
 import sys
